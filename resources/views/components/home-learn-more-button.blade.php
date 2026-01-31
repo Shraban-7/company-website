@@ -1,0 +1,1 @@
+<a href="{{ $href }}" class="{{ $class }} px-6 py-2 text-white rounded-3xl mb-3 sm:mb-0 sm:mr-3">Learn More</a>

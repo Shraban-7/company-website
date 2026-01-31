@@ -1,0 +1,1 @@
+<a href="{{ route('contact') }}" class="bg-yellow-500 px-6 py-2 text-white rounded-3xl mb-3 sm:mb-0 sm:mr-3">Contact Us</a>

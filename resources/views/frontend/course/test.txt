@@ -1,0 +1,22 @@
+<!-- @php
+    $data = [
+        'phy_handi' => 'wertyui',
+        'student_name'=> 'wertyui',
+        'father_name'=> 'wertyui',
+        'mother_name'=> 'wertyui',
+        'dob'=> 'wertyui',
+        'gender'=> 'wertyui',
+        'email'=> 'wertyui',
+        'phone'=> 'wertyui',
+        'identification_no'=> 'wertyui',
+        'identification_type'=> 'wertyui',
+        'home_district'=> 'wertyui',
+        'post_office'=> 'wertyui',
+        'address'=> 'wertyui',
+        'upazila'=> 'wertyui',
+        'have_computer'=> 'wertyui',
+        'payment'=> 'wertyui',
+        'education' =>'wertyui',
+    ];
+    $data = json_decode(json_encode($data));
+@endphp -->
